@@ -17,7 +17,7 @@ Example:<br>
 
 ## Publication Requests ##
 
-####Creating:####
+###Create:###
 
 Request:<br>
 ```
@@ -32,6 +32,26 @@ Request:<br>
         "user_id": "1"
     }
 }
+```
+Response:<br>
+```
+```
+Example:<br>
+```
+```
+###Update:###
+Request:<br>
+```
+```
+Response:<br>
+```
+```
+Example:<br>
+```
+```
+###Delete:###
+Request:<br>
+```
 ```
 Response:<br>
 ```
