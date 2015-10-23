@@ -59,5 +59,17 @@ Response:<br>
 Example:<br>
 ```
 ```
-
+## Comments ##
+###Create:###
+Request:<br>
+```
+{
+    "comment": {
+        "user_id": 1,
+        "publication_request_id": 1,
+        "content": "this is the comment hehehe",
+        "date": "october 22, 2020"
+    }
+}
+```
     
