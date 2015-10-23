@@ -3,6 +3,7 @@
 | ------------- |:-------------:| -----:| -----:|
 | POST      | /sign_in | sign in user | token |
 | DELETE      | /sign_out      |   sign out user | |
+| POST      | /users | create user | user |
 | GET | /users      |  view all users | list of users |
 | PUT | /users/:id      |  update user | |
 | DELETE | /users/:id      |  delete user | |
