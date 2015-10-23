@@ -7,7 +7,7 @@
 | PUT | /users/:id      |  update user | |
 | DELETE | /users/:id      |  delete user | |
 | GET | /publication_requests      |  retrieve publication request | publication request |
-| POST | /publication_requests      |  create publication request |  |
+| POST | /publication_requests      |  create publication request | publication request |
 | PUT | /publication_requests/:id      |  update publication request |  |
 | DELETE | /publication_requests/:id      |  delete publication request |  |
 
