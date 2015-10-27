@@ -83,4 +83,32 @@ Request:<br>
     }
 }
 ```
+
+## Creating a template ##
+Request:<br>
+```
+{  
+   "template":{  
+      "name":"2015 NSWN Flyer",
+      "user_id":1,
+      "dimensions":"5x7"
+   }
+}
+```
+Response:<br>
+```
+{  
+   "data":{  
+      "id":1,
+      "name":"2015 NSWN Flyer",
+      "user_id":1,
+      "dimensions":"5x7",
+      "created_at":"2015-10-27T20:00:47.309Z",
+      "updated_at":"2015-10-27T20:00:47.309Z"
+   }
+}
+```
+Example:<br>
+```
+```
     
