@@ -15,6 +15,17 @@ Example:<br>
 ```
 ```
 
+## Creating a user ##
+Request:<br>
+```
+```
+Response:<br>
+```
+```
+Example:<br>
+```
+```
+
 ## Publication Requests ##
 
 ###Create:###
