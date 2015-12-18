@@ -1,3 +1,30 @@
+# API
+### Table of Contents
+* [Logging in](#logging-in)
+      * [Request](#request)
+      * [Parameters](#parameters)
+      * [Responses](#responses)
+* [Users](#users)
+  * [Index](#index)
+      * [Request](#request-1)
+      * [Responses](#responses-1)
+  * [Show](#show)
+      * [Request](#request-2)
+      * [Parameters](#parameters-1)
+      * [Responses](#responses-2)
+  * [Create](#create)
+      * [Request](#request-3)
+      * [Parameters](#parameters-2)
+      * [Responses](#responses-3)
+* [Publication Requests](#publication-requests)
+  * [Create:](#create-1)
+  * [Update:](#update)
+  * [Delete:](#delete)
+* [Comments](#comments)
+  * [Create:](#create-2)
+* [Creating a template](#creating-a-template)
+
+
 ## Logging in ##
 ##### Request
 ```json
