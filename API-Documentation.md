@@ -1,6 +1,7 @@
 ## Logging in ##
-Request:<br>
-```
+##### Request
+```json
+POST /sign_in
 {
     "user": {
         "email": "test1@test.com",
@@ -8,30 +9,120 @@ Request:<br>
     }
 }
 ```
-Response:<br>
+##### Parameters
+> email=[string] _required_
+
+> password=[string] _required_
+
+##### Responses
+```json
+Status: 200 OK
+{
+    "user_email": "test1@test.com",
+    "auth_token": "iFLjqRtP4LUvZBMr8rVVSWKH"
+}
 ```
+
+## Users ##
+### Index
+Lists all users
+##### Request
+```
+ GET /users
+```
+##### Responses
+```json
+Status: 200 OK
+[
+     {
+        "id": 123,
+        "first_name": "Steve",
+        "last_name": "Smith",
+        "email": "ssmith@gmail.com",
+        "created_at": "2015-12-08T06:10:04.244Z",
+        "updated_at": "2015-12-08T06:10:04.244Z",
+        "roles_mask": 9
+    },
+    {
+        "id": 456,
+        "first_name": "Second",
+        "last_name": "User",
+        "email": "suser@gmail.com",
+        "created_at": "2015-12-08T06:10:04.244Z",
+        "updated_at": "2015-12-08T06:10:04.244Z",
+        "roles_mask": 8
+    }
+]
+```
+### Show
+Fetch a specific user
+##### Request
+```
+GET /users/:id
+```
+##### Parameters
+> id=[integer] _required_
+
+##### Responses
+```json
+Status: 200 OK
+{
+    "id": 123,
+    "first_name": "Steve",
+    "last_name": "Smith",
+    "email": "ssmith@gmail.com",
+    "created_at": "2015-12-08T06:10:04.244Z",
+    "updated_at": "2015-12-08T06:10:04.244Z",
+    "roles_mask": 9
+}
 ```
 Example:<br>
 ```
 ```
+### Create
+Creates a new user
+##### Request
+```json
+POST /users
+{
+    "user": {
+        "email": "ssmith@gmail.com",
+        "password": "Password1",
+        "first_name": "Steve",
+        "last_name": "Smith",
+    }
+}
+```
+##### Parameters
 
-## Creating a user ##
-Request:<br>
-```
-```
-Response:<br>
-```
-```
-Example:<br>
-```
-```
+> email=[string] _required_
 
+> password=[string] _required_
+
+> first_name=[string] _required_
+
+> last_name=[string] _required_
+
+##### Responses
+```json
+Status 201 Created
+{
+    "id": 7,
+    "first_name": "Steve",
+    "last_name": "Smith",
+    "email": "ssmith@gmail.com",
+    "created_at": "2015-12-18T01:21:08.998Z",
+    "updated_at": "2015-12-18T01:21:08.998Z",
+    "password_digest": "$2a$10$CcVwPqpEBJ4U8Ne.gWXEme2T.i8IM.AIWqS.QkfWHi5jitbeNTQQe",
+    "roles_mask": 8
+}
+```
 ## Publication Requests ##
 
 ###Create:###
 
 Request:<br>
-```
+```json
 {
     "publication_request": {
         "event": "NSWN 2015",
